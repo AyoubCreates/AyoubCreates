@@ -11,9 +11,6 @@ Three end-to-end pipelines (English, Arabic, multi-document) that extract knowle
 Code: [kg-summarization-multilingual](https://github.com/AyoubCreates/kg-summarization-multilingual)
 Live demos: [English](https://huggingface.co/spaces/AyoubX123X/kg-summarization-english), [Arabic](https://huggingface.co/spaces/AyoubX123X/kg-summarization-arabic), [Multi-document](https://huggingface.co/spaces/AyoubX123X/kg-summarization-multidoc)
 
-**AI Content Automation System (in development)**
-A multi-agent system built with Claude Code: 19 specialised agents produce short-form videos end to end, from script and cloned voice to motion graphics, sound design and quality checks.
-
 **Other NLP projects**
 [Fake news detection](https://github.com/AyoubCreates/fake-news-detection) (BERT, 6 classes), [sentiment classification](https://github.com/AyoubCreates/bert-sentiment-classification) (IMDB), [self-attention analysis](https://github.com/AyoubCreates/self-attention-transformers-imdb).
 
